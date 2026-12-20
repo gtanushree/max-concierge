@@ -1,0 +1,19 @@
+# Keys
+.env
+.env.*
+!.env.example
+
+# Installed packages and build output
+node_modules/
+.venv/
+dist/
+build/
+.vite/
+
+# Caches
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
