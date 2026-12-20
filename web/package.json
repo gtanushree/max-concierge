@@ -1,0 +1,27 @@
+{
+  "name": "maxconcierge-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "format": "prettier --write src ../extension ../mock-store ../e2e",
+    "format:check": "prettier --check src ../extension ../mock-store ../e2e",
+    "store": "vite ../mock-store --port 5181 --strictPort"
+  },
+  "dependencies": {
+    "@fontsource-variable/google-sans-flex": "^5.3.5",
+    "livekit-client": "^2.26.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
