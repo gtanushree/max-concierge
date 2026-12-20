@@ -22,10 +22,20 @@ We wanted Maximize to notice first, and have the claim ready before the customer
 4. **Files the claim after a yes.** Max reads the order back and files only when the customer agrees.
 5. **Answers questions.** Customers can type or talk, in Hindi, English, Hinglish, Tamil, Telugu, Bengali or Marathi. Max can also say whether a gift card or the cashback link saves more, and which card to use.
 
-There are two more parts:
+**For the Maximize team:** paste a new store's terms, and Claude drafts the rules. Each rule shows the exact line it came from, and a person approves it before Max uses it.
 
-- **For the Maximize team:** paste a new store's terms, and Claude drafts the rules. Each rule shows the exact line it came from, and a person approves it before Max uses it.
-- **Refer and earn:** both friends earn equally, and only after the store confirms the order. The reward comes out of money Maximize has already earned. Accounts that look fake go to a person or get nothing.
+## Refer and earn
+
+Half of what Maximize earns on a friend's orders goes to the two friends, in equal parts, up to ₹100 each.
+
+For example, say Maximize keeps 3% of a ₹4,000 order, which is ₹120. Half of that is ₹60, so each friend gets ₹30 and Maximize keeps ₹60. The 3% is our guess, and the demo has a slider to change it.
+
+- **It can't lose money.** Rewards are paid only after the store confirms the order, out of money already earned. A returned order pays nothing.
+- **Both can see where it stands.** Each friend has a stage and a date, and Max can answer "mera referral reward kab aayega?"
+- **Fake accounts are caught.** Someone who already had an account gets nothing. Nor does a second account with the same phone and the same payment details.
+- **Families aren't punished.** One odd sign, like a shared phone, goes to a person, who has three days to decide. If nobody does, the reward is paid.
+
+In the demo, the friends and the warning signs are samples that you switch on yourself.
 
 ## How it works
 
@@ -73,11 +83,29 @@ These are our own tests on sample orders. Real customers will ask things we have
 - Accounts are kept in memory, so a restart clears them.
 - Native speakers haven't checked the Tamil, Telugu, Bengali and Marathi replies yet.
 
-## What we would do next
+## What comes next
 
-1. Connect it to Maximize's real order and tracking data.
-2. Start with one store and a small group of customers.
-3. Measure three things: how many missing cashbacks are claimed in time, how many support messages that saves, and how often Max is wrong.
+These are not in the demo. They are what we would build with Maximize.
+
+**Saving proof on every phone**
+
+- **Android:** our test app uses Android's accessibility permission to read the order confirmation screen, and only in the sample store's app. The real version would sit inside Maximize's own app, cover real stores, and need Google Play's approval for that permission.
+- **iPhone, shopping in Safari:** a Safari extension can do what our Chrome extension does, with mostly the same code.
+- **iPhone, shopping in a store's app:** Apple doesn't let one app read another. The demo already accepts a screenshot. Forwarded order emails would be a second way.
+- **Order emails, on any phone:** each customer gets their own address to forward orders to, and Max fills in the details. He wouldn't need access to their inbox.
+
+**Connecting it to Maximize**
+
+- Use real order and tracking data, send claims to the support team, and tell the customer when the status changes.
+- Send phone notifications, and let people reach Max on WhatsApp or a phone number.
+- Add more stores, and warn the team when a store changes its terms.
+- Check referrals against real phone and payment details.
+
+**Before real customers use it**
+
+- Move accounts to a proper database, and get a privacy and legal review.
+- Have native speakers check every language.
+- Start with one store and a small group. Measure claims filed in time, support messages saved, and how often Max is wrong.
 
 ## Try it
 
