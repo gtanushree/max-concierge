@@ -1,0 +1,13 @@
+*
+!web
+!backend/app
+!backend/pyproject.toml
+!backend/uv.lock
+!extension
+!mock-store
+!deploy/start.sh
+**/node_modules
+**/dist
+**/__pycache__
+**/.env*
+**/.DS_Store
