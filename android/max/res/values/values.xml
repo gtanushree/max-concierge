@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Plain" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">#1F8E5A</item>
+    </style>
+    <string name="service_description">Saves the order number, amount and date when a store you opened from Maximize confirms your order. It can only see the stores on its list, and never reads payment screens.</string>
+</resources>

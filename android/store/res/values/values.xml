@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Plain" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1D1B19</item>
+        <item name="android:colorAccent">#A33D1F</item>
+    </style>
+    <item name="order_number" type="id" />
+    <item name="order_item" type="id" />
+    <item name="order_amount" type="id" />
+    <item name="order_date" type="id" />
+</resources>
