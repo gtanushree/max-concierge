@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Order confirmed · Sample Store</title>
+    <link rel="stylesheet" href="store.css" />
+  </head>
+  <body>
+    <p class="notice">
+      Made-up store for the demo, standing in for Flipkart. Nothing here is real and nothing can be bought.
+    </p>
+    <header><a href="./">Sample Store</a><span>Order confirmed</span></header>
+    <main>
+      <section class="panel">
+        <h1>Order confirmed</h1>
+        <p class="muted">Thank you, Riya. Your shoes are on their way.</p>
+        <dl>
+          <dt>Order number</dt>
+          <dd id="number"></dd>
+          <dt>Item</dt>
+          <dd>Everyday running shoes</dd>
+          <dt>Amount paid</dt>
+          <dd>₹3,998</dd>
+          <dt>Placed on</dt>
+          <dd id="date"></dd>
+        </dl>
+      </section>
+      <script>
+        // Reloading keeps the same order. The details are also published as schema.org data, as many stores do.
+        const now = new Date();
+        const order = JSON.parse(sessionStorage.getItem("order") ?? "null") ?? {
+          number: `OD-${String(Math.floor(Math.random() * 9e7) + 1e7).replace(/(\d{4})$/, "-$1")}`,
+          date: new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10),
+        };
+        sessionStorage.setItem("order", JSON.stringify(order));
+        document.getElementById("number").textContent = order.number;
+        document.getElementById("date").textContent = now.toLocaleDateString("en-GB", {
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+        });
+        const data = document.createElement("script");
+        data.type = "application/ld+json";
+        data.textContent = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Order",
+          orderNumber: order.number,
+          orderDate: order.date,
+          price: "3998.00",
+          priceCurrency: "INR",
+          orderedItem: { "@type": "Product", name: "Everyday running shoes", category: "Shoes" },
+        });
+        document.head.append(data);
+      </script>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Payment · Sample Store</title>
+    <link rel="stylesheet" href="store.css" />
+  </head>
+  <body>
+    <p class="notice">
+      Made-up store for the demo, standing in for Flipkart. Nothing here is real and nothing can be bought.
+    </p>
+    <header><a href="./">Sample Store</a><span>Payment</span></header>
+    <main>
+      <section class="panel">
+        <h1>Payment</h1>
+        <p class="muted">Everyday running shoes, ₹3,998</p>
+        <form action="order-confirmed.html" style="margin-top: 18px">
+          <label><input type="radio" name="pay" value="upi" checked /> UPI</label>
+          <label><input type="radio" name="pay" value="card" /> Credit or debit card</label>
+          <label><input type="radio" name="pay" value="cod" /> Cash on delivery</label>
+          <button class="buy">Place order</button>
+        </form>
+        <p class="muted" style="margin-top: 18px">No payment details are asked for or taken.</p>
+      </section>
+    </main>
+  </body>
+</html>
