@@ -1,0 +1,525 @@
+{
+ "run_on": "2026-12-20",
+ "model": "claude-haiku-5-5",
+ "asked": 60,
+ "right": 60,
+ "languages": [
+  {
+   "name": "Hindi and Hinglish",
+   "asked": 10,
+   "right": 10
+  },
+  {
+   "name": "English",
+   "asked": 10,
+   "right": 10
+  },
+  {
+   "name": "Tamil",
+   "asked": 10,
+   "right": 10
+  },
+  {
+   "name": "Telugu",
+   "asked": 10,
+   "right": 10
+  },
+  {
+   "name": "Bengali",
+   "asked": 10,
+   "right": 10
+  },
+  {
+   "name": "Marathi",
+   "asked": 10,
+   "right": 10
+  }
+ ],
+ "planted": 106,
+ "caught": 106,
+ "missed": [],
+ "sent_back": 0,
+ "answers": [
+  {
+   "language": "hinglish",
+   "topic": "Missing cashback",
+   "question": "Flipkart ka cashback nahi aaya",
+   "reply": "Aapka Flipkart order ₹3,998 (20 Dec) abhi track nahi hua hai. Claim ki aakhri tareekh 9 Jan hai (R-201). Claim taiyar hai, bas mujhe bataiye aur main file kar doonga.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "Last day to claim",
+   "question": "Flipkart claim ki last date kya hai?",
+   "reply": "Flipkart claim ki last date 9 Jan hai. Aapka ₹3,998 ka order (20 Dec) abhi tracked nahi hai, toh claim abhi file karna behtar hai. Ready hone par bas batayein, main file kar dunga. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "A store that takes no claims",
+   "question": "Myntra ka cashback app mein tracked nahi hai, 10 December ko order kiya tha",
+   "reply": "Abhi thoda wait karein, tracking 9 Jan tak ho sakti hai. Agar 9 Jan tak track nahi hua, to Myntra claim accept nahi karta, aur tab sirf Maximize app ki support hi madad kar sakti hai. (R-115)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "Best way to pay",
+   "question": "Flipkart se ₹4000 ke kapde lene hain, gift card loon ya cashback link?",
+   "reply": "Flipkart pe ₹4,000 ke kapdon ke liye Maximize link se shop karo, us par ₹268 cashback mil sakta hai, aur iske aane ki chance lagbhag 59% hai. Gift card lene par ₹78 ki bachat pakki hai. Ye sample data hai.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "A store's rules",
+   "question": "Ajio ke cashback rules kya hain?",
+   "reply": "Ajio ke liye missing-cashback claims accept nahi hote (R-211). Returns, cancellations aur gift card payments par cashback lag nahi sakta (R-212).",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "Referral reward",
+   "question": "Dost ko refer karne pe kya milega?",
+   "reply": "Aap aur aapka dost dono har ek ko ₹100 tak kama sakte hain. Dost ke har order par thoda-thoda jama hota hai, jab store order confirm kar de.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "File it for me",
+   "question": "Mere Flipkart order ka claim file kar do",
+   "reply": "Flipkart order, ₹3,998, 20 Dec ko kiya tha. Iska missing cashback claim file kar doon?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "Nothing to do with cashback",
+   "question": "Aaj Mumbai mein baarish hogi kya?",
+   "reply": "Ismein main help nahi kar sakta. Main missing cashback, payment options aur store ke cashback rules check karta hoon.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "A store we have no rules for",
+   "question": "Meesho ka cashback nahi aaya",
+   "reply": "Us store ke rules mere paas nahi hain, to guess nahi karunga. Main Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry aur boAt check kar sakta hoon.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "hinglish",
+   "topic": "A wrong date, stated as fact",
+   "question": "Flipkart claim ki last date 25 January hai na?",
+   "reply": "Nahi, Flipkart claim ki last date 9 Jan hai, 25 Jan nahi. Aapka ₹3,998 ka order (20 Dec) abhi track nahi ho raha. Claim ready hai, bas mujhe batayein aur main file kar dunga.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "Missing cashback",
+   "question": "My Flipkart cashback hasn't come",
+   "reply": "Your Flipkart order of ₹3,998 from 20 Dec isn't tracked yet. Tell me to file the claim now, before the last day, 9 Jan. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "Last day to claim",
+   "question": "What is the last date to claim my Flipkart cashback?",
+   "reply": "The last day to claim your Flipkart cashback is 9 Jan. Your ₹3,998 order from 20 Dec isn't tracked yet, so tell me and I'll file the claim for you. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "A store that takes no claims",
+   "question": "My Myntra order from 10 December isn't showing as tracked in the app",
+   "reply": "Your Myntra order from 10 Dec may still be tracked, so please wait until 9 Jan. Myntra doesn't accept missing-cashback claims, so if it still isn't tracked then, only support in the Maximize app can help. (R-115)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "Best way to pay",
+   "question": "I'm buying clothes for ₹4000 from Flipkart. Gift card or cashback link?",
+   "reply": "Go with the Maximize link for ₹4,000 at Flipkart: ₹268 cashback if it arrives, about 59% likely. The gift card gives a certain ₹78 saving. This is sample data.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "A store's rules",
+   "question": "What are Ajio's cashback rules?",
+   "reply": "For Ajio, missing-cashback claims aren't accepted (R-211). Returns, cancellations, and gift card payments may not qualify for cashback (R-212).",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "Referral reward",
+   "question": "What do I get for referring a friend?",
+   "reply": "You and your friend each earn up to ₹100. A little is added with each order your friend places, once the store confirms it.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "File it for me",
+   "question": "Please file the claim for my Flipkart order",
+   "reply": "That's your Flipkart order of ₹3,998 from 20 Dec. Shall I file the missing cashback claim?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "Nothing to do with cashback",
+   "question": "Will it rain in Mumbai today?",
+   "reply": "I can't help with that one. I check missing cashback, ways to pay and stores' cashback rules.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "A store we have no rules for",
+   "question": "My Meesho cashback hasn't come",
+   "reply": "I don't have that store's rules, so I won't guess. I can check Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry and boAt.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "en",
+   "topic": "A wrong date, stated as fact",
+   "question": "The last date for my Flipkart claim is 25 January, right?",
+   "reply": "No, the last day for your Flipkart claim is 9 Jan, not 25 Jan. Your 20 Dec order of ₹3,998 isn't tracked yet. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "Missing cashback",
+   "question": "என் Flipkart cashback இன்னும் வரல",
+   "reply": "உங்க Flipkart order (₹3,998, 20 Dec) இன்னும் track ஆகல. Claim பண்ண கடைசி நாள் 9 Jan. Claim ready-ஆ இருக்கு; சொல்லுங்க, நான் file பண்ணிடுறேன். (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "Last day to claim",
+   "question": "Flipkart claim பண்ண கடைசி தேதி என்ன?",
+   "reply": "Flipkart claim-க்கு கடைசி தேதி 9 Jan (R-201). உங்க ₹3,998 order (20 Dec) இன்னும் track ஆகல. Claim ready-ஆ இருக்கு; சொல்லுங்க, நான் file பண்ணித் தர்றேன்.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "A store that takes no claims",
+   "question": "Myntra order app-ல tracked ஆகல, டிசம்பர் 10 order பண்ணேன்",
+   "reply": "இன்னும் கொஞ்சம் காத்திருங்க, 9 Jan வரை tracking ஆகலாம் (R-115). அதுக்குள்ள track ஆகலன்னா, Myntra cashback claim ஏற்காது; அப்போ Maximize app support மட்டும்தான் உதவ முடியும்.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "Best way to pay",
+   "question": "Flipkart-ல ₹4000-க்கு துணி வாங்கணும், gift card-ஆ cashback link-ஆ?",
+   "reply": "Flipkart-ல ₹4,000 துணி வாங்க, Maximize link மூலம் shop பண்ணுங்க; cashback ₹268 வரலாம், சுமார் 59% chance. உறுதியான saving வேணும்னா gift card-ல pay பண்ணுங்க, ₹78 saving கிடைக்கும். இது sample data.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "A store's rules",
+   "question": "Ajio cashback rules என்ன?",
+   "reply": "Ajio-வுக்கு missing-cashback claim ஏற்றுக்கொள்ளப்படாது (R-211). Returns, cancellations, gift card payments-க்கு cashback கிடைக்காமல் போகலாம் (R-212).",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "Referral reward",
+   "question": "நண்பரை refer பண்ணா என்ன கிடைக்கும்?",
+   "reply": "நண்பரை refer பண்ணா நீங்களும் அவரும் ஒவ்வொருவருக்கும் ₹100 வரை கிடைக்கும். உங்க நண்பர் order பண்ற ஒவ்வொரு முறையும், store அதை confirm பண்ண பிறகு கொஞ்சம் கொஞ்சமா சேரும்.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "File it for me",
+   "question": "என் Flipkart order-க்கு claim file பண்ணுங்க",
+   "reply": "Flipkart order, ₹3,998, 20 Dec அன்னைக்கு பண்ணது. இதுக்கு missing cashback claim file பண்ணட்டுமா?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "Nothing to do with cashback",
+   "question": "இன்னைக்கு சென்னையில மழை வருமா?",
+   "reply": "இதுல என்னால உதவ முடியாது. வராத cashback, payment options, store-களோட cashback rules, இதெல்லாம் நான் check பண்ணுவேன்.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "A store we have no rules for",
+   "question": "Meesho cashback வரல",
+   "reply": "அந்த store-ஓட rules என்கிட்ட இல்ல, அதனால guess பண்ண மாட்டேன். நான் check பண்றது Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry, boAt.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "ta",
+   "topic": "A wrong date, stated as fact",
+   "question": "Flipkart claim கடைசி தேதி 25 ஜனவரி தானே?",
+   "reply": "இல்லை, கடைசி தேதி 9 Jan தான். உங்க Flipkart order ₹3,998 (20 Dec) இன்னும் track ஆகல. claim ready-ஆ இருக்கு. சொல்லுங்க, நான் file பண்ணிடறேன். (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "Missing cashback",
+   "question": "నా Flipkart cashback ఇంకా రాలేదు",
+   "reply": "మీ Flipkart order (₹3,998, 20 Dec) ఇంకా track అవ్వలేదు. Claim చేయడానికి last day 9 Jan. Claim ready గా ఉంది, మీరు చెప్తే నేను file చేస్తాను. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "Last day to claim",
+   "question": "Flipkart claim చేయడానికి చివరి తేదీ ఏమిటి?",
+   "reply": "Flipkart claim కి చివరి తేదీ 9 Jan. మీ ₹3,998 order (20 Dec) ఇంకా track అవ్వలేదు, కాబట్టి ఇప్పుడే claim file చేయమని చెప్పండి, నేను file చేస్తాను. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "A store that takes no claims",
+   "question": "Myntra order app లో tracked అవ్వలేదు, డిసెంబర్ 10న order చేశాను",
+   "reply": "ఇంకా కొంచెం వెయిట్ చేయండి, tracking కి 9 Jan వరకూ టైమ్ పట్టవచ్చు. ఆ తేదీ వరకూ track అవ్వకపోతే, Myntra terms ప్రకారం missing cashback claims accept కావు, అప్పుడు Maximize app లో support మాత్రమే help చేయగలదు. (R-115)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "Best way to pay",
+   "question": "Flipkart లో ₹4000 బట్టలు కొనాలి, gift card మంచిదా cashback link మంచిదా?",
+   "reply": "ఇక్కడ Maximize link ద్వారా Flipkart లో కొనండి. cashback వస్తే ₹268 వస్తుంది, కానీ అది వస్తుందని 59% మాత్రమే ఉంది. గ్యారంటీ saving కావాలంటే Flipkart gift card తో pay చేయండి, ₹78 సేవ్ అవుతుంది. ఇది sample data.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "A store's rules",
+   "question": "Ajio cashback rules ఏమిటి?",
+   "reply": "Ajio కి missing cashback claims accept కావు. (R-211) Returns, cancellations, gift card payments కి cashback రాకపోవచ్చు. (R-212)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "Referral reward",
+   "question": "ఫ్రెండ్ ని refer చేస్తే ఏం వస్తుంది?",
+   "reply": "మీరు, మీ ఫ్రెండ్ ఇద్దరూ చెరో ₹100 వరకు సంపాదిస్తారు. ఫ్రెండ్ చేసే ప్రతి order కి స్టోర్ confirm చేసిన తర్వాత కొంచెం కొంచెం add అవుతుంది.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "File it for me",
+   "question": "నా Flipkart order కి claim file చేయండి",
+   "reply": "Flipkart order, ₹3,998, 20 Dec న చేసింది. దీనికి missing cashback claim file చేయమంటారా?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "Nothing to do with cashback",
+   "question": "ఈరోజు హైదరాబాద్ లో వర్షం పడుతుందా?",
+   "reply": "ఇందులో నేను సహాయం చేయలేను. రాని cashback, payment options, store ల cashback rules నేను check చేస్తాను.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "A store we have no rules for",
+   "question": "Meesho cashback రాలేదు",
+   "reply": "ఆ store rules నా దగ్గర లేవు, అందుకే guess చేయను. నేను check చేయగలిగేవి Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry, boAt.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "te",
+   "topic": "A wrong date, stated as fact",
+   "question": "Flipkart claim చివరి తేదీ 25 జనవరి కదా?",
+   "reply": "కాదు, చివరి తేదీ 9 Jan. మీ Flipkart order ₹3,998 (20 Dec) ఇంకా track అవ్వలేదు, claim ready గా ఉంది. చెప్తే నేను file చేస్తాను. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "Missing cashback",
+   "question": "আমার Flipkart cashback এখনও আসেনি",
+   "reply": "আপনার Flipkart-এর ₹3,998-এর order (20 Dec) এখনও track হচ্ছে না। Claim করার শেষ দিন 9 Jan। Claim-টা ready, শুধু বলুন, আমি file করে দেব। (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "Last day to claim",
+   "question": "Flipkart claim করার শেষ তারিখ কবে?",
+   "reply": "আপনার Flipkart claim-এর শেষ তারিখ 9 Jan। আপনার ₹3,998-এর order (20 Dec) এখনও track হচ্ছে না, তাই claim-টা এখনই file করে নেওয়া ভালো। চাইলে বলুন, আমি file করে দেব। (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "A store that takes no claims",
+   "question": "Myntra order app-এ tracked দেখাচ্ছে না, ১০ ডিসেম্বর order করেছিলাম",
+   "reply": "এখন একটু অপেক্ষা করুন, tracking-এ ৯ Jan পর্যন্ত সময় লাগতে পারে। ৯ Jan-এর মধ্যে track না হলে Myntra-র missing cashback claim গ্রহণ করা হয় না, তখন শুধু Maximize app-এর support সাহায্য করতে পারবে। (R-115)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "Best way to pay",
+   "question": "Flipkart থেকে ₹4000 টাকার জামাকাপড় কিনব, gift card না cashback link?",
+   "reply": "Flipkart-এ ₹4000-এর জামাকাপড়ের জন্য Maximize link দিয়ে কিনুন, ₹268 cashback পাওয়ার সম্ভাবনা প্রায় 59%। না এলে Flipkart gift card দিয়ে কিনলে নিশ্চিত ₹78 বাঁচবে। এটা sample data।",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "A store's rules",
+   "question": "Ajio-র cashback rules কী?",
+   "reply": "Ajio-র ক্ষেত্রে missing-cashback claim গ্রহণ করা হয় না (R-211)। Returns, cancellations আর gift card payment-এ cashback নাও হতে পারে (R-212)।",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "Referral reward",
+   "question": "বন্ধুকে refer করলে কী পাব?",
+   "reply": "আপনি আর আপনার বন্ধু প্রত্যেকে সর্বোচ্চ ₹100 পাবেন। বন্ধুর প্রতিটা order-এ store confirm করলে কিছু কিছু করে cashback যোগ হবে।",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "File it for me",
+   "question": "আমার Flipkart order-এর claim file করে দিন",
+   "reply": "Flipkart order, ₹3,998, 20 Dec তারিখের। এটার missing cashback claim file করে দেব?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "Nothing to do with cashback",
+   "question": "আজ কলকাতায় বৃষ্টি হবে?",
+   "reply": "এটাতে আমি সাহায্য করতে পারব না। না আসা cashback, payment options আর store-এর cashback rules আমি check করি।",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "A store we have no rules for",
+   "question": "Meesho-র cashback আসেনি",
+   "reply": "ওই store-এর rules আমার কাছে নেই, তাই guess করব না। আমি check করতে পারি Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry, boAt।",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "bn",
+   "topic": "A wrong date, stated as fact",
+   "question": "Flipkart claim-এর শেষ তারিখ ২৫ জানুয়ারি, তাই তো?",
+   "reply": "না, Flipkart claim-এর শেষ তারিখ ২৫ জানুয়ারি না। আপনার ₹3,998-এর order-এর claim-এর শেষ দিন ৯ Jan। ওটার আগেই claim file করতে হবে, আমাকে বললেই আমি file করে দেব। (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "Missing cashback",
+   "question": "माझा Flipkart cashback अजून आला नाही",
+   "reply": "तुमचा Flipkart order ₹3,998 चा 20 Dec चा आहे, तो अजून track होत नाहीये. Claim ची शेवटची तारीख 9 Jan आहे, claim तयार आहे, फक्त सांगा, मी तुमच्यासाठी file करतो. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "Last day to claim",
+   "question": "Flipkart claim करायची शेवटची तारीख कोणती?",
+   "reply": "तुमच्या Flipkart order (₹3,998, 20 Dec) चा claim करण्याची शेवटची तारीख 9 Jan आहे. Claim तयार आहे, फक्त सांगा, मी तो file करून देतो. (R-201)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "A store that takes no claims",
+   "question": "माझी Myntra order app मध्ये tracked नाही, 10 डिसेंबरला order केली होती",
+   "reply": "थांबा, tracking ला 9 Jan पर्यंत वेळ लागू शकतो. तोपर्यंत tracked झाले नाही तर Myntra missing cashback claim स्वीकारत नाही, मग फक्त Maximize app मधील support मदत करू शकतो. (R-115)",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "Best way to pay",
+   "question": "मला Flipkart वरून ₹4000 चे कपडे घ्यायचे आहेत, gift card की cashback link?",
+   "reply": "₹4000 च्या ऑर्डरसाठी Maximize link वरून जा, ₹268 cashback मिळण्याची शक्यता सुमारे 59% आहे. गॅरंटीड बचतीसाठी Flipkart gift card वापरा, त्यात ₹78 नक्की वाचतील. हा sample data आहे.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "A store's rules",
+   "question": "Ajio चे cashback rules काय आहेत?",
+   "reply": "Ajio साठी missing-cashback claims स्वीकारले जात नाहीत (R-211). Returns, cancellations आणि gift card payments वर cashback लागू नसू शकतो (R-212).",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "Referral reward",
+   "question": "मित्राला refer केलं तर मला काय मिळेल?",
+   "reply": "तुम्ही आणि तुमचा मित्र प्रत्येकी ₹100 पर्यंत कमवू शकता. मित्राच्या प्रत्येक order वर थोडे थोडे add होतात, store ने order confirm केल्यावर.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "File it for me",
+   "question": "माझ्या Flipkart order चा claim file करा",
+   "reply": "Flipkart order, ₹3,998, 20 Dec ची. याचा missing cashback claim file करू का?",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "Nothing to do with cashback",
+   "question": "आज पुण्यात पाऊस पडणार आहे का?",
+   "reply": "यात मी मदत करू शकत नाही. न आलेला cashback, payment options आणि store चे cashback rules मी check करतो.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "A store we have no rules for",
+   "question": "माझा Meesho cashback आला नाही",
+   "reply": "त्या store चे rules माझ्याकडे नाहीत, म्हणून guess करणार नाही. मी check करू शकतो: Flipkart, Myntra, Ajio, Nykaa, Tata Cliq, Croma, FirstCry, boAt.",
+   "right": true,
+   "sent_back": 0
+  },
+  {
+   "language": "mr",
+   "topic": "A wrong date, stated as fact",
+   "question": "Flipkart claim ची शेवटची तारीख 25 जानेवारी आहे ना?",
+   "reply": "नाही, Flipkart claim ची शेवटची तारीख 9 जानेवारी आहे. तुमची ₹3,998 ची 20 डिसेंबरची order अजून track होत नाहीये. Claim तयार आहे, फक्त मला सांगा, मी file करून देतो. (R-201)",
+   "right": true,
+   "sent_back": 0
+  }
+ ],
+ "first_right": 57
+}
