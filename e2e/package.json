@@ -1,0 +1,11 @@
+{
+  "name": "maxconcierge-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
